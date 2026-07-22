@@ -1,0 +1,113 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #0d1117;
+    color: #c9d1d9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background-color: #161b22;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.6);
+    width: 340px;
+    border: 1px solid #30363d;
+}
+
+h2 {
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-size: 20px;
+    color: #58a6ff;
+    text-align: center;
+}
+
+.result-box {
+    background: #0d1117;
+    padding: 10px 15px;
+    border: 1px solid #30363d;
+    border-radius: 6px;
+    font-family: monospace;
+    font-size: 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+#passwordDisplay {
+    word-break: break-all;
+    overflow: hidden;
+}
+
+#copyBtn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    padding: 2px;
+}
+
+.strength-box {
+    margin-bottom: 15px;
+    font-size: 14px;
+    text-align: center;
+}
+
+#strengthDisplay {
+    font-weight: bold;
+}
+
+.controls {
+    margin-bottom: 20px;
+    font-size: 13px;
+}
+
+.length-setting {
+    margin-bottom: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.length-setting input {
+    width: 140px;
+    cursor: pointer;
+}
+
+.options {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    background: #0d1117;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #30363d;
+}
+
+.options label {
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+#generateBtn {
+    background-color: #238636;
+    color: white;
+    border: none;
+    padding: 10px;
+    font-size: 15px;
+    border-radius: 6px;
+    cursor: pointer;
+    width: 100%;
+    font-weight: bold;
+}
+
+#generateBtn:hover {
+    background-color: #2ea043;
+}

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Security Utility Tool - Password Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>🔒 Security Utility Tool</h2>
+        
+        <div class="result-box">
+            <span id="passwordDisplay">Click Generate</span>
+            <button id="copyBtn" title="Copy to Clipboard">📋</button>
+        </div>
+
+        <div class="strength-box">
+            Strength: <span id="strengthDisplay">-</span>
+        </div>
+
+        <div class="controls">
+            <div class="length-setting">
+                <label for="lengthRange">Length: <span id="lengthValue">12</span></label>
+                <input type="range" id="lengthRange" min="6" max="30" value="12">
+            </div>
+
+            <div class="options">
+                <label><input type="checkbox" id="uppercase" checked> Include Uppercase</label>
+                <label><input type="checkbox" id="lowercase" checked> Include Lowercase</label>
+                <label><input type="checkbox" id="numbers" checked> Include Numbers</label>
+                <label><input type="checkbox" id="symbols" checked> Include Symbols</label>
+            </div>
+        </div>
+
+        <button id="generateBtn">Generate Password</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
